@@ -27,6 +27,7 @@ Visualization (Matplotlib, Seaborn)
 
 Basic matrix operations using NumPy
 
+
 SETUP INSTRUCTIONS
 
 Install Python (version 3.8 or above)
@@ -36,12 +37,15 @@ python --version
 (Optional) Create a virtual environment:
 python -m venv env
 
+
 Activate it:
 Windows: env\Scripts\activate
 macOS/Linux: source env/bin/activate
 
+
 Install required libraries:
 pip install numpy pandas matplotlib seaborn scikit-learn mlxtend scipy
+
 
 LIBRARIES USED
 
@@ -52,6 +56,7 @@ Seaborn - For statistical plots
 Scikit-learn (sklearn)- For machine learning algorithms (Regression, Classification, Clustering)
 Mlxtend - For Apriori Algorithm (Association Rule Mining)
 SciPy - For statistical and correlation analysis
+
 
 PROGRAMS INCLUDED
 
@@ -73,6 +78,7 @@ K-Means Clustering (Diabetes Dataset)
 
 Decision Tree Classification (brain_size.csv)
 
+
 HOW TO RUN A PROGRAM
 
 Open Command Prompt or Terminal.
@@ -85,6 +91,7 @@ python filename.py
 Example:
 python apriori_algorithm.py
 python kmeans_clustering.py
+
 
 TIPS
 
