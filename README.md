@@ -1,6 +1,6 @@
 DATA ANALYTICS PRACTICALS - README
 
-OVERVIEW:
+*OVERVIEW:
 This folder contains Python programs for Data Analytics practicals using various datasets such as:
 
 brain_size.csv
@@ -28,7 +28,7 @@ Visualization (Matplotlib, Seaborn)
 Basic matrix operations using NumPy
 
 
-SETUP INSTRUCTIONS
+*SETUP INSTRUCTIONS
 
 Install Python (version 3.8 or above)
 To check version:
@@ -38,16 +38,16 @@ python --version
 python -m venv env
 
 
-Activate it:
+*Activate it:
 Windows: env\Scripts\activate
 macOS/Linux: source env/bin/activate
 
 
-Install required libraries:
+*Install required libraries:
 pip install numpy pandas matplotlib seaborn scikit-learn mlxtend scipy
 
 
-LIBRARIES USED
+*LIBRARIES USED
 
 NumPy - For matrix operations and numerical calculations
 Pandas - For data manipulation and analysis
@@ -58,7 +58,7 @@ Mlxtend - For Apriori Algorithm (Association Rule Mining)
 SciPy - For statistical and correlation analysis
 
 
-PROGRAMS INCLUDED
+*PROGRAMS INCLUDED
 
 Linear Algebra on Matrices (NumPy)
 
@@ -79,7 +79,7 @@ K-Means Clustering (Diabetes Dataset)
 Decision Tree Classification (brain_size.csv)
 
 
-HOW TO RUN A PROGRAM
+*HOW TO RUN A PROGRAM
 
 Open Command Prompt or Terminal.
 
@@ -93,7 +93,7 @@ python apriori_algorithm.py
 python kmeans_clustering.py
 
 
-TIPS
+*TIPS
 
 Keep all required CSV files (datasets) in the same folder as the Python files.
 
